@@ -1,6 +1,6 @@
 <script lang="ts">
+import Applications from "./Applications.svelte";
 import Board from "./Board.svelte";
-import Contexts from "./Contexts.svelte";
 import Surface from "./Surface.svelte";
 
 let { source }: { source: string } = $props();
@@ -18,7 +18,7 @@ let { source }: { source: string } = $props();
 	<details class="baseline"><summary>查看原有 B0 基线</summary>
 		<Surface surface="light" />
 		<Surface surface="dark" />
-		<Contexts />
+		<Applications />
 	</details>
 	<footer>第一轮形状探索 · 候选尚未选定或采用</footer>
 </main>
