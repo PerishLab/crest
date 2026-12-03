@@ -1,5 +1,5 @@
 <script lang="ts">
-import Contexts from "./Contexts.svelte";
+import Applications from "./Applications.svelte";
 import Surface from "./Surface.svelte";
 
 let { source }: { source: string } = $props();
@@ -15,7 +15,7 @@ let { source }: { source: string } = $props();
 	</header>
 	<Surface surface="light" />
 	<Surface surface="dark" />
-	<Contexts />
+	<Applications />
 	<footer>本页展示现有品牌基线，候选与公开授权仍由对应 Issue 跟进</footer>
 </main>
 
